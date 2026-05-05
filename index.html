@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vishnu Vardhan — AI/ML Student & Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Rangapuri Vishnu Vardhan — B.Tech Computer Science (AI & ML) student, full stack developer, and tech enthusiast." />
+  <meta name="keywords" content="Vishnu Vardhan, portfolio, AI, ML, web developer, full stack" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== AURORA BACKGROUND ===== -->
+  <div class="aurora-bg">
+    <div class="aurora-blob blob-1"></div>
+    <div class="aurora-blob blob-2"></div>
+    <div class="aurora-blob blob-3"></div>
+    <div class="aurora-blob blob-4"></div>
+    <div class="aurora-blob blob-5"></div>
+  </div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">Vishnu Vardhan</a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="reveal">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Rangapuri <span class="gold">Vishnu Vardhan</span></h1>
+          <p class="hero-role">AI/ML Student &amp; Full Stack Developer</p>
+          <div class="typewriter-wrapper">
+            <span class="typewriter-text" id="typewriter"></span>
+          </div>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fas fa-briefcase"></i> View My Work
+            </a>
+            <a href="#" class="btn btn-outline">
+              <i class="fas fa-download"></i> Download Resume
+            </a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper">
+          <div class="hero-image-container">
+            <div class="hero-image-ring" id="heroRing"></div>
+            <img src="vishnu_profile.png" alt="Vishnu Vardhan" id="heroPhoto" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-content">
+        <div class="about-image-container reveal-scale">
+          <img src="vishnu_profile.png" alt="Vishnu Vardhan" />
+        </div>
+        <div class="about-text reveal">
+          <p>
+            I'm Vishnu Vardhan, a B.Tech Computer Science (AI &amp; ML) student at
+            Kalasalingam Academy of Research and Education, Tamil Nadu (2023–2027),
+            with a CGPA of 8.59. I'm passionate about building intelligent systems
+            and modern web applications. From training ML models to crafting responsive
+            UIs, I bring both analytical thinking and creative execution to everything
+            I build. I'm a lifelong learner who thrives in hackathons, loves exploring
+            new technologies, and turns curiosity into working products.
+          </p>
+          <div class="about-highlights" data-stagger-children data-stagger-delay="400">
+            <div class="highlight-card reveal-stagger">
+              <div class="highlight-icon">🎓</div>
+              <h4>CGPA 8.59</h4>
+              <p>Academic Excellence</p>
+            </div>
+            <div class="highlight-card reveal-stagger">
+              <div class="highlight-icon">🏆</div>
+              <h4>Top 5 in 2 Hackathons</h4>
+              <p>Competitive Builder</p>
+            </div>
+            <div class="highlight-card reveal-stagger">
+              <div class="highlight-icon">💼</div>
+              <h4>2 Active Internships</h4>
+              <p>Industry Exposure</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+      <div class="skills-grid" data-stagger-children>
+        <!-- Programming Languages -->
+        <div class="skill-category reveal-stagger">
+          <div class="skill-category-title">
+            <i class="fas fa-code"></i> Programming Languages
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">C</span>
+            <span class="skill-pill">SQL</span>
+          </div>
+        </div>
+        <!-- Technologies & Tools -->
+        <div class="skill-category reveal-stagger">
+          <div class="skill-category-title">
+            <i class="fas fa-tools"></i> Technologies &amp; Tools
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">GitHub</span>
+            <span class="skill-pill">Firebase</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">TensorFlow</span>
+            <span class="skill-pill">Flutter</span>
+          </div>
+        </div>
+        <!-- ML & Data -->
+        <div class="skill-category reveal-stagger">
+          <div class="skill-category-title">
+            <i class="fas fa-chart-line"></i> ML &amp; Data
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">NumPy</span>
+            <span class="skill-pill">Pandas</span>
+            <span class="skill-pill">Scikit-learn</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid" data-stagger-children>
+        <!-- Project 1 -->
+        <div class="project-card reveal-stagger">
+          <div class="project-icon"><i class="fas fa-seedling"></i></div>
+          <h3>AgriTrade – Agricultural Trading Mobile App</h3>
+          <p>A mobile app connecting farmers and retailers for agricultural product trading with Firebase auth, real-time database, Twilio OTP login, and voice-assisted workflows for low-literacy users.</p>
+          <div class="project-tags">
+            <span class="project-tag">Flutter</span>
+            <span class="project-tag">Firebase</span>
+            <span class="project-tag">Twilio OTP</span>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card reveal-stagger">
+          <div class="project-icon"><i class="fas fa-parking"></i></div>
+          <h3>IoT-Based Smart Parking System</h3>
+          <p>An IoT parking management system using ESP32 and RFID authentication with ultrasonic sensors for real-time slot detection and a local web interface for monitoring. Validated using Wokwi simulation.</p>
+          <div class="project-tags">
+            <span class="project-tag">ESP32</span>
+            <span class="project-tag">RFID</span>
+            <span class="project-tag">Ultrasonic Sensors</span>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card reveal-stagger">
+          <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+          <h3>IoT-Based Heartbeat Monitoring System</h3>
+          <p>A real-time heartbeat monitoring system using pulse sensors and microcontrollers for continuous heart rate tracking and basic health monitoring.</p>
+          <div class="project-tags">
+            <span class="project-tag">ESP8266/ESP32</span>
+            <span class="project-tag">Pulse Sensor</span>
+          </div>
+        </div>
+        <!-- Project 4 -->
+        <div class="project-card reveal-stagger">
+          <div class="project-icon"><i class="fas fa-brain"></i></div>
+          <h3>Machine Learning Model Development &amp; Evaluation</h3>
+          <p>Implemented ML models for classification and prediction tasks with data preprocessing, feature engineering, and performance evaluation using standard ML libraries.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">NumPy</span>
+            <span class="project-tag">Pandas</span>
+            <span class="project-tag">Scikit-learn</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="timeline reveal">
+        <!-- Entry 1 -->
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-role">Web Development Intern</div>
+            <div class="timeline-company">Sqrock IT Solutions</div>
+            <div class="timeline-duration">
+              <i class="far fa-calendar-alt"></i> 3 May 2026 – 1 Month | Remote
+            </div>
+            <ul>
+              <li>Selected for Web Development Internship with real-world project exposure</li>
+              <li>Developing skills in building and structuring web applications</li>
+              <li>Adhering to professional standards and team collaboration guidelines</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Entry 2 -->
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-role">Full Stack Development Intern</div>
+            <div class="timeline-company">CodeAlpha</div>
+            <div class="timeline-duration">
+              <i class="far fa-calendar-alt"></i> 1 May 2026 – 30 May 2026
+            </div>
+            <ul>
+              <li>Selected for Full Stack Development Internship focused on web technologies</li>
+              <li>Applying frontend and backend development concepts on assigned tasks</li>
+              <li>Gaining exposure to application development workflows</li>
+            </ul>
+          </div>
+        </div>
+        <!-- Entry 3 -->
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-role">Co-Founder</div>
+            <div class="timeline-company">TrustaryMart (Shopify E-Commerce Store)</div>
+            <div class="timeline-duration">
+              <i class="far fa-calendar-alt"></i> 2024 | India (Online)
+            </div>
+            <ul>
+              <li>Built and managed a Shopify store selling fashion &amp; electronics across India</li>
+              <li>Handled product sourcing, supplier negotiations, and pricing</li>
+              <li>Managed listings, order processing, and customer support</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info-cards" data-stagger-children>
+          <div class="contact-card reveal-left">
+            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-card-info">
+              <h4>Email</h4>
+              <a href="mailto:vishnurangapuri2005@gmail.com">vishnurangapuri2005@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card reveal-left">
+            <div class="contact-card-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-card-info">
+              <h4>Phone</h4>
+              <p>+91 9493994758</p>
+            </div>
+          </div>
+          <div class="contact-card reveal-left">
+            <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-card-info">
+              <h4>Location</h4>
+              <p>Guntur, Andhra Pradesh, India</p>
+            </div>
+          </div>
+          <div class="contact-card reveal-left">
+            <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="contact-card-info">
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/rangapuri-vishnu-3626ba372" target="_blank" rel="noopener">rangapuri-vishnu</a>
+            </div>
+          </div>
+          <div class="contact-card reveal-left">
+            <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+            <div class="contact-card-info">
+              <h4>GitHub</h4>
+              <a href="https://github.com/vishnu12-2005" target="_blank" rel="noopener">vishnu12-2005</a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" data-stagger-children data-stagger-delay="400">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group reveal-stagger">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group reveal-stagger">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group reveal-stagger">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+            </div>
+            <div class="reveal-stagger">
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 10px;">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 <span class="gold">Vishnu Vardhan</span>. Crafted with passion &amp; purpose.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
